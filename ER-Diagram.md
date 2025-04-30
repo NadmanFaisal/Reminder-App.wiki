@@ -1,0 +1,1 @@
+![Entity-relation Diagram](https://github.com/NadmanFaisal/Reminder-App/blob/main/wiki_images/ER_Diagram.drawio.png)
