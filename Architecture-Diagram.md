@@ -1,1 +1,1 @@
-TBD
+![Layered-Microservices style C&C architecture, highlighting the important components, along with redundant services and load balancers.](https://github.com/NadmanFaisal/Reminder-App/blob/main/wiki_images/Architecture%20Diagram.png)
