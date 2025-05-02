@@ -3,14 +3,48 @@
 ## Functional Requirements
 
 1. The system shall allow users to sign in to the app.
+
+    1.1. As a user, I would like to sign up manually using the app, so that I can view my reminders.
+    
+    1.2. As a user, I would like to sign up using gmail, so that I can view my reminders.
+    
+    1.3. As a user, I would like to log in to the system manually, so that I can view my reminders.
+    
+    1.4. As a user, I would like to log in to the system using gmail, so that I can view my reminders.
+
 2. The system shall allow the users to log out of the app.
+
+    2.1. As a user, I would like to log out of the system, so that someone else can login.
+
 3. The system shall allow the users to create reminders.
+
+   3.1. As a user, I want to create reminders, so that I can be reminded of my important tasks.
+
 4. The system shall allow the users to mark reminders as complete. 
+
+    4.1. As a user, I want to mark my tasks complete, so that I can add new reminders.
+
 5. The system shall allow the users to see all of the previous reminders.
+
+    5.1. As a user, I want to view my previous reminders, so that I can keep track of my accomplished tasks.
+
 6. The system shall show the summary of today's reminders.
+
+    6.1. As a user, I want to view all of my tasks for today, so I can do them.
+
+    6.2. As a user, I want to view all my tasks for my next days, so I can plan ahead for them.
+
 7. The system shall allow the users to browse through the dates and create reminders.
+
+    7.1. As a user, I want to browse the calendar and create tasks for future dates, so I can schedule ahead.
+
 8. The system shall allow the users to edit existing reminders.
+
+    8.1. As a user, I want to edit my reminders, so that I can correct existing typos.
+
 9. The system shall allow the users to delete the reminders.
+
+    9.1. As a user, I want to delete any reminders, so that I am not reminded of them.
 
 ## Non-Functional Requirements
 
