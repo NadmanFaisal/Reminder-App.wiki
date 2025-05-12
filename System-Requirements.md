@@ -6,11 +6,11 @@
 
     1.1. As a user, I would like to sign up manually using the app, so that I can view my reminders. [#25](https://github.com/NadmanFaisal/Reminder-App/issues/25)
     
-    1.2. As a user, I would like to sign up using gmail, so that I can view my reminders.
+    1.2. As a user, I would like to sign up using gmail, so that I can view my reminders. [#26](https://github.com/NadmanFaisal/Reminder-App/issues/26)
     
-    1.3. As a user, I would like to log in to the system manually, so that I can view my reminders. [27](https://github.com/NadmanFaisal/Reminder-App/issues/27)
+    1.3. As a user, I would like to log in to the system manually, so that I can view my reminders. [#27](https://github.com/NadmanFaisal/Reminder-App/issues/27)
     
-    1.4. As a user, I would like to log in to the system using gmail, so that I can view my reminders.
+    1.4. As a user, I would like to log in to the system using gmail, so that I can view my reminders. [#28](https://github.com/NadmanFaisal/Reminder-App/issues/28)
 
 2. The system shall allow the users to log out of the app.
 
