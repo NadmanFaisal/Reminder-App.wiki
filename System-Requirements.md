@@ -4,7 +4,7 @@
 
 1. The system shall allow users to sign in to the app.
 
-    1.1. As a user, I would like to sign up manually using the app, so that I can view my reminders.
+    1.1. As a user, I would like to sign up manually using the app, so that I can view my reminders. [#Issue25](https://github.com/NadmanFaisal/Reminder-App/issues/25)
     
     1.2. As a user, I would like to sign up using gmail, so that I can view my reminders.
     
