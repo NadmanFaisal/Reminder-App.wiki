@@ -22,7 +22,7 @@
 
 4. The system shall allow the users to mark reminders as complete. 
 
-    4.1. As a user, I want to mark my tasks complete, so that I can add new reminders.
+    4.1. As a user, I want to mark my tasks complete, so that I can add new reminders. [#31](https://github.com/NadmanFaisal/Reminder-App/issues/31)
 
 5. The system shall allow the users to see all of the previous reminders.
 
@@ -36,7 +36,7 @@
 
 7. The system shall allow the users to browse through the dates and create reminders.
 
-    7.1. As a user, I want to browse the calendar and create tasks for future dates, so I can schedule ahead.
+    7.1. As a user, I want to browse the calendar and create tasks for future dates, so I can schedule ahead. [#31](https://github.com/NadmanFaisal/Reminder-App/issues/31)
 
 8. The system shall allow the users to edit existing reminders.
 
