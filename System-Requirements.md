@@ -26,7 +26,7 @@
 
 5. The system shall allow the users to see all of the previous reminders.
 
-    5.1. As a user, I want to view my previous reminders, so that I can keep track of my accomplished tasks.
+    5.1. As a user, I want to view my previous reminders, so that I can keep track of my accomplished tasks. [#35](https://github.com/NadmanFaisal/Reminder-App/issues/35)
 
 6. The system shall show the summary of today's reminders.
 
