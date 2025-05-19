@@ -40,7 +40,7 @@
 
 8. The system shall allow the users to edit existing reminders.
 
-    8.1. As a user, I want to edit my reminders, so that I can correct existing typos.
+    8.1. As a user, I want to edit my reminders, so that I can correct existing typos. [#37](https://github.com/NadmanFaisal/Reminder-App/issues/37)
 
 9. The system shall allow the users to delete the reminders.
 
