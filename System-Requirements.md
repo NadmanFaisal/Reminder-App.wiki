@@ -44,7 +44,7 @@
 
 9. The system shall allow the users to delete the reminders.
 
-    9.1. As a user, I want to delete any reminders, so that I am not reminded of them.
+    9.1. As a user, I want to delete any reminders, so that I am not reminded of them. [#39](https://github.com/NadmanFaisal/Reminder-App/issues/39)
 
 ## Non-Functional Requirements
 
