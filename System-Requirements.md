@@ -14,7 +14,7 @@
 
 2. The system shall allow the users to log out of the app.
 
-    2.1. As a user, I would like to log out of the system, so that someone else can login.
+    2.1. As a user, I would like to log out of the system, so that someone else can login. [#41](https://github.com/NadmanFaisal/Reminder-App/issues/41)
 
 3. The system shall allow the users to create reminders.
 
