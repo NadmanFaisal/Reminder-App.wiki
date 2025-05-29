@@ -28,11 +28,11 @@
 
     5.1. As a user, I want to view my previous reminders, so that I can keep track of my accomplished tasks. [#35](https://github.com/NadmanFaisal/Reminder-App/issues/35)
 
-6. The system shall show the summary of today's reminders.
+6. The system shall allow the user to receive notifications of reminders.
 
-    6.1. As a user, I want to view all of my tasks for today, so I can do them.
+    6.1. As a user, I want to receive notifications of my tasks, so I can do them.
 
-    6.2. As a user, I want to view all my tasks for my next days, so I can plan ahead for them.
+    6.2. As a user, I want to turn off notifiactions, so I am not disturbed of them.
 
 7. The system shall allow the users to browse through the dates and create reminders.
 
